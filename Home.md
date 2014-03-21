@@ -1,5 +1,6 @@
 ## PaperMail
 **Click [here](https://github.com/BukkitCodersUnited/paperMail/wiki/Table-of-Contents) to go to the Table of Contents.**
+
 ![](https://dl.dropbox.com/u/54150450/BukkitDev/paperMail/mailbox.png)
 
 ### Introduction
