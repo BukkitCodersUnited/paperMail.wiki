@@ -3,3 +3,6 @@
 ### Screenshots
 ![](https://dl.dropbox.com/u/54150450/BukkitDev/paperMail/sendingGUI.png)
 ![](https://dl.dropboxusercontent.com/u/54150450/BukkitDev/paperMail/Crafting.png)
+
+### Videos
+![](https://www.youtube.com/watch?feature=player_embedded&v=-mbstCatWDA)
