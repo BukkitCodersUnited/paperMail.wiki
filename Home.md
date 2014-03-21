@@ -1,3 +1,5 @@
+## PaperMail
+
 ### Introduction
 
 With this plugin you can send other players items, texts, and money with a physical mailbox.
