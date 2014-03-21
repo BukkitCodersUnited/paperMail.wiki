@@ -2,3 +2,4 @@
 2. [How to Use](https://github.com/BukkitCodersUnited/paperMail/wiki/How-to-Use)
 3. [Permissions](https://github.com/BukkitCodersUnited/paperMail/wiki/Permissions)
 4. [Config.yml Configuration](https://github.com/BukkitCodersUnited/paperMail/wiki/Config.yml-Configuration)
+5. [Dependencies and Todo List](https://github.com/BukkitCodersUnited/paperMail/wiki/Dependencies-and-Todo-List)
