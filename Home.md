@@ -1,4 +1,5 @@
 ## PaperMail
+![](https://dl.dropbox.com/u/54150450/BukkitDev/paperMail/mailbox.png)
 
 ### Introduction
 
