@@ -1,1 +1,1 @@
-1. [Screenshots, Videos, and Previews](https://github.com/BukkitCodersUnited/paperMail/wiki/Screenshots,-Previews,-and-Videos)
+1. [Screenshots, Videos, and Previews](https://github.com/BukkitCodersUnited/paperMail/wiki/Screenshots,-Videos,-and-Previews)
