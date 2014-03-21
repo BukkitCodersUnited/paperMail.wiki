@@ -1,4 +1,4 @@
-## How to Compile from Source Code
+**How to Compile from Source Code**
 
 ### Obtaining the Source Code
 
