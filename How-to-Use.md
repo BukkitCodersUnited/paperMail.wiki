@@ -1,4 +1,4 @@
-Item Mailing
+### Item Mailing
 
 To get started with the item mailing you need to create a mailbox sign or craft some letterpaper to send a itemletter.
 
@@ -10,7 +10,7 @@ To define the recipient of the mail add a written book in the top-left slot of t
 
 When clicking the send button (the green wool on the right side) your mail will be sent.
 
-Text Mailing
+### Text Mailing
 
 To send a text mail simply enter the command
 
