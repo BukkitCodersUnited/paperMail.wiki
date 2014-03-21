@@ -13,6 +13,7 @@ The link above will bring you to the main github page. This contains mostly unst
 If you already have the Github for Windows App installed, you can go ahead and click "Clone in Desktop" on the right hand side. If you don't, you don't really need it. You can download the latest source anytime with the "Download Zip" button right below the "Clone in Desktop" button. If you use "Clone in Desktop", you will have to locate where Github chooses to store it's repositories on your system. Once you find the folder, you can proceed to the "Compiling in Eclipse" or the "Compiling with Maven" sections, depending on which you prefer. If you downloaded the zip file, once you extract it, find the folder you extracted it to. Take special note of the folder name and location and proceed to the "Compiling in Eclipse" or the "Compiling with Maven" sections, depending on which you prefer. (This section assumes you have either Eclipse for Java or the Maven Build Automation 3.2.1 or better.)
 
 ### Compiling in Eclipse
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/eclipseimport_zpsc036059c.png)
 **Importing the Project using the M2E (Maven to Eclipse) Plugin**
 
 This is by far the easiest way to import any maven project into Eclipse hands-free. If you have Eclipse but don't already have the M2E plugin, it can be found here : [M2E Plugin](https://www.eclipse.org/m2e/download/). If you don't know how to install plugins into Eclipse you can Google how to do it.
