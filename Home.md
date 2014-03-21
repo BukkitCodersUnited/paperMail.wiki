@@ -20,3 +20,5 @@ Money may be sent through the ItemMail GUI by right clicking a mailbox or letter
 5. Charge money to send text mail (optional, v1.0.0.7 and above)
 6. Charge money to send items, configurable per item or per mail. (optional, v1.0.0.7 and above)
 7. Send money through a Bank Note Item. (optional, v1.0.1.3 and above)
+
+Still Interested? Click here to go to the Table of Contents.
