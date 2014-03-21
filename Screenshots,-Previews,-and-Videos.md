@@ -5,4 +5,5 @@
 ![](https://dl.dropboxusercontent.com/u/54150450/BukkitDev/paperMail/Crafting.png)
 
 ### Videos
-![MyVideo](https://www.youtube.com/watch?v=-mbstCatWDA)
+**External Links!**
+[Plugin Showcase by bobby1727mc](https://www.youtube.com/watch?v=-mbstCatWDA)
