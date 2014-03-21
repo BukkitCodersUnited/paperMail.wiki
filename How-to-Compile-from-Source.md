@@ -16,7 +16,9 @@ If you already have the Github for Windows App installed, you can go ahead and c
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/eclipseimport_zpsc036059c.png)
 **Importing the Project using the M2E (Maven to Eclipse) Plugin**
 
-This is by far the easiest way to import any maven project into Eclipse hands-free. If you have Eclipse but don't already have the M2E plugin, it can be found here : [M2E Plugin](https://www.eclipse.org/m2e/download/). If you don't know how to install plugins into Eclipse you can Google how to do it.
+This is by far the easiest way to import any maven project into Eclipse hands-free. If you have Eclipse but don't already have the M2E plugin, it can be found here : [M2E Plugin](https://www.eclipse.org/m2e/download/). If you don't know how to install plugins into Eclipse you can Google how to do it. In the image above you can see how to import ANY project into eclipse. Once you choose import, you will get a menu like this picture, and if you have the M2E plugin installed, you will see the sub-menu "Maven". From in the sub-menu, choose "Existing Maven Projects".
+
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/exmavenproject_zpsbb13c39e.png)
 
 **Importing the Project using just the project folder**
 
