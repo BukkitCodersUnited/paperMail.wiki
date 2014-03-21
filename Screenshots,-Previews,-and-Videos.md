@@ -5,4 +5,4 @@
 ![](https://dl.dropboxusercontent.com/u/54150450/BukkitDev/paperMail/Crafting.png)
 
 ### Videos
-![](https://www.youtube.com/watch?feature=player_embedded&v=-mbstCatWDA)
+< iframe title="YouTube video player" width="480" height="390" src="https://www.youtube.com/watch?v=-mbstCatWDA?autoplay=1" frameborder="0" allowfullscreen>< /iframe>
