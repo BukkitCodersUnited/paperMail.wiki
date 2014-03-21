@@ -1,3 +1,5 @@
+### Introduction
+
 With this plugin you can send other players items, texts, and money with a physical mailbox.
 
 Every player has an default mailbox which can be accessed by left clicking a mailbox sign. Also a mailbox can be created from a chest to add additional space in a players inbox.
@@ -8,7 +10,7 @@ Texts which are sent through a command get converted to a physical letter and ge
 
 Money may be sent through the ItemMail GUI by right clicking a mailbox or letterpaper. Inside the ItemMail GUI, there is now a gold Bar item that appears if Sending money is enabled in the config. You may left click to increase the amount and right click to decrease the amount. When you are done, click send and your money will be converted into a "Bank Note" item(a piece of paper) and be sent to the recipient! The recipient may then hold this Bank Note in their hand and right click it to deposit the money into their account.
 
-## Features
+### Features
 1. Fully configurable default inbox
 2. Fully configurable sending window
 3. Sending items to other players inboxes
