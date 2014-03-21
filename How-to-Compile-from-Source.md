@@ -1,5 +1,13 @@
 ### How to Compile from Source Code
 
+First, you need to obtain the source code. You can find that here : 
+
+https://github.com/BukkitCodersUnited/paperMail
+
+The link above will bring you to the main github page. This contains mostly unstable builds, but all of the bleeding edge updates and features. It should look like this : 
+
+![](https://www.dropbox.com/s/h56ghf3ia6hhghr/papermailgithub.png)
+
 To compile the latest version from source, clone this repository. This plugin uses Maven to handle it's dependencies, google Maven and download the latest version, then run
 
 mvn clean package
