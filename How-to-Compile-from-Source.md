@@ -48,6 +48,12 @@ On the next screen, click "Clone URI" and click the "Next" button at the bottom.
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/cloneuri2_zpsc611053f.png)
 
+In the URI section with the cursor in it, copy the URI from the PaperMail Github page shown below and paste it.
+
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/gituri_zps4b144a09.png)
+
+It should looks like this : 
+
 ### Compiling with Maven
 
 ### ATTENTION!
