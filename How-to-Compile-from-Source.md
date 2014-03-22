@@ -1,4 +1,4 @@
-**How to Compile from Source Code**
+<a name="Top"></a>**How to Compile from Source Code**
 
 ## Sections
 1. [Obtaining the Source Code](#Source)
@@ -23,6 +23,8 @@ The link above will bring you to the main github page. This contains mostly unst
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/papermailgithub_zps9428cb04.png)
 
 If you already have the Github for Windows App installed, you can go ahead and click "Clone in Desktop" on the right hand side. If you don't, you don't really need it. You can download the latest source anytime with the "Download Zip" button right below the "Clone in Desktop" button. If you use "Clone in Desktop", you will have to locate where Github chooses to store it's repositories on your system. Once you find the folder, you can proceed to the "Compiling in Eclipse" or the "Compiling with Maven" sections, depending on which you prefer. If you downloaded the zip file, once you extract it, find the folder you extracted it to. Take special note of the folder name and location and proceed to the "Compiling in Eclipse" or the "Compiling with Maven" sections, depending on which you prefer. (This section assumes you have either Eclipse for Java or the Maven Build Automation 3.2.1 or better installed and functioning with the Java SDK. If you have neither, you should Google how to get one of them installed and working.)
+
+[Back to Top](#Top)
 
 ### Compiling in Eclipse
 In this section I will explain how to import this project into Eclipse using two popular Plugins that simplify the import process. It is of course possible to add it in as a new project and configure the Build Paths, etc. manually. If you already know how to do that, then this section is not for you.
