@@ -6,11 +6,11 @@
 
      A. [Importing the Project using the M2E (Maven to Eclipse) Plugin](#M2EImport)
 
-     B. Importing the Project using the Egit/Github Plugin in Eclipse
+     B. [Importing the Project using the Egit/Github Plugin in Eclipse] (#EgitImport)
 
      C. Compiling your working project in Eclipse
 
-3. Compiling with Maven
+3. [Compiling with Maven](#CompileMaven)
 
 ### <a name="Source"></a>Obtaining the Source Code
 
@@ -48,7 +48,7 @@ You should now see a window that looks like this. Go ahead and click "Finish" at
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
 
-**Importing the Project using the Egit/Github Plugin in Eclipse**
+<a name="EgitImport"></a>**Importing the Project using the Egit/Github Plugin in Eclipse**
 
 If you have Eclipse but don't already have the Egit plugin, it can be found here : [Egit Plugin](http://www.eclipse.org/egit/download/). If you don't know how to install plugins into Eclipse you can Google how to do it. In the image at the top of this section you can see how to import ANY project into eclipse. Using this method is a bit more complicated than the M2E method, as you still might have to manually download the dependencies and add them to the build path.
 
@@ -88,7 +88,7 @@ Almost done! Click "Import as General Project."
 
 Finally! Lastly, name your project or leave it the default "Papermail", then click finish! PaperMail is now imported into Eclipse! (You may still have to configure your build path and dependency paths. M2E will do this for you automatically, but Egit and Eclipse in general will make you do this for every new project you import/create.
 
-### Compiling with Maven
+### <a name="CompileMaven"></a>Compiling with Maven
 
 ### ATTENTION!
 
