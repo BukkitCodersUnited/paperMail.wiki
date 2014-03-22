@@ -3,9 +3,13 @@
 ## Sections
 1. [Obtaining the Source Code](#Source)
 2. Compiling in Eclipse
+
      A. Importing the Project using the M2E (Maven to Eclipse) Plugin
+
      B. Importing the Project using the Egit/Github Plugin in Eclipse
+
      C. Compiling your working project in Eclipse
+
 3. Compiling with Maven
 
 ### <a name="Source"></a>Obtaining the Source Code
