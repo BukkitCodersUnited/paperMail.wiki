@@ -1,5 +1,13 @@
 **How to Compile from Source Code**
 
+## Sections
+1. Obtaining the Source Code
+2. Compiling in Eclipse
+     A. Importing the Project using the M2E (Maven to Eclipse) Plugin
+     B. Importing the Project using the Egit/Github Plugin in Eclipse
+     C. Compiling your working project in Eclipse
+3. Compiling with Maven
+
 ### Obtaining the Source Code
 
 First, you need to obtain the source code. You can find that here : 
