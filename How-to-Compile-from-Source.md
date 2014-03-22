@@ -22,7 +22,7 @@ This is by far the easiest way to import any maven project into Eclipse hands-fr
 
 You should now see a window that looks like this. Go ahead and click "Finish" at the bottom of the window. You have now imported PaperMail using the M2E plugin!
 
-![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/finm2estep_zpsf83374d0.png)
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
 
 **Importing the Project using just the project folder**
 
