@@ -12,6 +12,8 @@
 
 3. [Compiling with Maven](#CompileMaven)
 
+4. [ATTENTION!](#Attention)
+
 ### <a name="Source"></a>Obtaining the Source Code
 
 First, you need to obtain the source code. You can find that here : 
@@ -47,6 +49,8 @@ On the next screen, hit browse and point Eclipse to the location of where Github
 You should now see a window that looks like this. Go ahead and click "Finish" at the bottom of the window. You have now imported PaperMail using the M2E plugin! (All dependencies will be automatically provided by the M2E plugin!)
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
+
+[Back to Top](#Top)
 
 <a name="EgitImport"></a>**Importing the Project using the Egit/Github Plugin in Eclipse**
 
@@ -88,8 +92,12 @@ Almost done! Click "Import as General Project."
 
 Finally! Lastly, name your project or leave it the default "Papermail", then click finish! PaperMail is now imported into Eclipse! (You may still have to configure your build path and dependency paths. M2E will do this for you automatically, but Egit and Eclipse in general will make you do this for every new project you import/create.
 
+[Back to Top](#Top)
+
 ### <a name="CompileMaven"></a>Compiling with Maven
 
-### ATTENTION!
+### <a name="Attention"></a>ATTENTION!
 
 I REALLY NEED BUG TESTERS! IF INTERESTED PLEASE PM ME!I I WILL GIVE YOU CREDIT ON THE PLUGIN PAGE AND PLUGIN ITSELF FOR YOUR HELP! (This plugin is provided donation free. It takes a lot of time to code a plugin and testing for all possible scenarios is not easy for me :/ To Eliminate time with releasing stable copies of updated PaperMail versions with new features, bug testing helps alot, plus you/your server will have access to early releases of the plugin before they are hosted on bukkit.)
+
+[Back to Top](#Top)
