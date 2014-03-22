@@ -28,7 +28,7 @@ On the next screen, hit browse and point Eclipse to the location of where Github
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/m2eselect2_zps459009ba.png)
 
-You should now see a window that looks like this. Go ahead and click "Finish" at the bottom of the window. You have now imported PaperMail using the M2E plugin!
+You should now see a window that looks like this. Go ahead and click "Finish" at the bottom of the window. You have now imported PaperMail using the M2E plugin! (All dependencies will be automatically provided by the M2E plugin!)
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
 
