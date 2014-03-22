@@ -96,6 +96,8 @@ Finally! Lastly, name your project or leave it the default "Papermail", then cli
 
 ### <a name="CompileMaven"></a>Compiling with Maven
 
+[Back to Top](#Top)
+
 ### <a name="Attention"></a>ATTENTION!
 
 I REALLY NEED BUG TESTERS! IF INTERESTED PLEASE PM ME!I I WILL GIVE YOU CREDIT ON THE PLUGIN PAGE AND PLUGIN ITSELF FOR YOUR HELP! (This plugin is provided donation free. It takes a lot of time to code a plugin and testing for all possible scenarios is not easy for me :/ To Eliminate time with releasing stable copies of updated PaperMail versions with new features, bug testing helps alot, plus you/your server will have access to early releases of the plugin before they are hosted on bukkit.)
