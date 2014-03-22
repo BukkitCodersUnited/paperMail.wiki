@@ -32,7 +32,8 @@ You should now see a window that looks like this. Go ahead and click "Finish" at
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
 
-**Importing the Project using just the project folder**
+**Importing the Project Egit/Github in Eclipse**
+
 
 ### Compiling with Maven
 
