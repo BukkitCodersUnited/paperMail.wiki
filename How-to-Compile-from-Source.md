@@ -4,7 +4,7 @@
 1. [Obtaining the Source Code](#Source)
 2. [Compiling in Eclipse](#EclipseCompile)
 
-     A. Importing the Project using the M2E (Maven to Eclipse) Plugin
+     A. [Importing the Project using the M2E (Maven to Eclipse) Plugin](#M2EImport)
 
      B. Importing the Project using the Egit/Github Plugin in Eclipse
 
@@ -30,7 +30,7 @@ If you already have the Github for Windows App installed, you can go ahead and c
 In this section I will explain how to import this project into Eclipse using two popular Plugins that simplify the import process. It is of course possible to add it in as a new project and configure the Build Paths, etc. manually. If you already know how to do that, then this section is not for you.
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/eclipseimport_zpsc036059c.png)
-**Importing the Project using the M2E (Maven to Eclipse) Plugin**
+<a name="M2EImport"></a>**Importing the Project using the M2E (Maven to Eclipse) Plugin**
 
 This is by far the easiest way to import any maven project into Eclipse hands-free. If you have Eclipse but don't already have the M2E plugin, it can be found here : [M2E Plugin](https://www.eclipse.org/m2e/download/). If you don't know how to install plugins into Eclipse you can Google how to do it. In the image above you can see how to import ANY project into eclipse.
 
