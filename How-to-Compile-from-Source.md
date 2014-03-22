@@ -2,7 +2,7 @@
 
 ## Sections
 1. [Obtaining the Source Code](#Source)
-2. Compiling in Eclipse
+2. [Compiling in Eclipse](#EclipseCompile)
 
      A. Importing the Project using the M2E (Maven to Eclipse) Plugin
 
@@ -26,7 +26,7 @@ If you already have the Github for Windows App installed, you can go ahead and c
 
 [Back to Top](#Top)
 
-### Compiling in Eclipse
+### <a name="EclipseCompile"></a>Compiling in Eclipse
 In this section I will explain how to import this project into Eclipse using two popular Plugins that simplify the import process. It is of course possible to add it in as a new project and configure the Build Paths, etc. manually. If you already know how to do that, then this section is not for you.
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/eclipseimport_zpsc036059c.png)
