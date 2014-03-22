@@ -62,6 +62,10 @@ If it does, go ahead and click "Next" at the bottom.
 
 Make sure Master is selected and click "Next".
 
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/egit_zps1b052b57.png)
+
+If you want, pick where you want Egit/Github to save PaperMail for working on in Eclipse. Otherwise, the default location is fine, just remember where it is.
+
 ### Compiling with Maven
 
 ### ATTENTION!
