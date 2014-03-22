@@ -40,6 +40,8 @@ If you have Eclipse but don't already have the Egit plugin, it can be found here
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/gitclipse_zpsfc3ae1f8.png)
 
+Once you choose import, you will get a menu like this picture, and if you have the Egit/Github plugin installed, you will see the sub-menu "Git". From in the sub-menu, choose "Projects from Git".
+
 ### Compiling with Maven
 
 ### ATTENTION!
