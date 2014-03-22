@@ -6,4 +6,4 @@
 6. [How to Compile from Source](https://github.com/BukkitCodersUnited/paperMail/wiki/How-to-Compile-from-Source)
 7. [License and Legal Poop](https://github.com/BukkitCodersUnited/paperMail/wiki/License-and-Legal-Poop)
 
-[Previous Page](https://github.com/BukkitCodersUnited/paperMail/wiki)   Table of Contents   [Next Page](https://github.com/BukkitCodersUnited/paperMail/wiki/Screenshots,-Videos,-and-Previews)
+[Previous Page](https://github.com/BukkitCodersUnited/paperMail/wiki)      Table of Contents      [Next Page](https://github.com/BukkitCodersUnited/paperMail/wiki/Screenshots,-Videos,-and-Previews)
