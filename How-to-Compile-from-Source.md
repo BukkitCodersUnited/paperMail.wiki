@@ -19,9 +19,11 @@ If you already have the Github for Windows App installed, you can go ahead and c
 This is by far the easiest way to import any maven project into Eclipse hands-free. If you have Eclipse but don't already have the M2E plugin, it can be found here : [M2E Plugin](https://www.eclipse.org/m2e/download/). If you don't know how to install plugins into Eclipse you can Google how to do it. In the image above you can see how to import ANY project into eclipse.
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/exmavenproject_zpsbb13c39e.png)
+
 Once you choose import, you will get a menu like this picture, and if you have the M2E plugin installed, you will see the sub-menu "Maven". From in the sub-menu, choose "Existing Maven Projects".
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/m2eselect_zps70415a25.png)
+
 On the next screen, hit browse and point Eclipse to the location of where Github stores it's PaperMail Repository or where you unzipped the PaperMail source to and click "Ok".
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/m2eselect2_zps459009ba.png)
