@@ -34,7 +34,7 @@ You should now see a window that looks like this. Go ahead and click "Finish" at
 
 ![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/09997111-bfd7-436d-a2c2-b94cfabfb1b8_zpsad3dee14.png)
 
-**Importing the Project Egit/Github in Eclipse**
+**Importing the Project using the Egit/Github Plugin in Eclipse**
 
 If you have Eclipse but don't already have the Egit plugin, it can be found here : [Egit Plugin](http://www.eclipse.org/egit/download/). If you don't know how to install plugins into Eclipse you can Google how to do it. In the image at the top of this section you can see how to import ANY project into eclipse. Using this method is a bit more complicated than the M2E method, as you still might have to manually download the dependencies and add them to the build path.
 
