@@ -54,6 +54,10 @@ In the URI section with the cursor in it, copy the URI from the PaperMail Github
 
 It should looks like this : 
 
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/gituri2_zps824b64f8.png)
+
+If it does, go ahead and click "Next" at the bottom.
+
 ### Compiling with Maven
 
 ### ATTENTION!
