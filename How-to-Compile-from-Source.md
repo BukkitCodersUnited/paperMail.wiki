@@ -66,6 +66,14 @@ Make sure Master is selected and click "Next".
 
 If you want, pick where you want Egit/Github to save PaperMail for working on in Eclipse. Otherwise, the default location is fine, just remember where it is.
 
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/egit2_zpse617f26a.png)
+
+Almost done! Click "Import as General Project."
+
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/Egit3_zpsfe89bef0.png)
+
+Finally! Lastly, name your project or leave it the default "Papermail", then click finish! PaperMail is now imported into Eclipse! (You may still have to configure your build path and dependency paths. M2E will do this for you automatically, but Egit and Eclipse in general will make you do this for every new project you import/create.
+
 ### Compiling with Maven
 
 ### ATTENTION!
