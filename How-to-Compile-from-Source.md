@@ -58,6 +58,10 @@ It should looks like this :
 
 If it does, go ahead and click "Next" at the bottom.
 
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/masterpaper_zps63b14b10.png)
+
+Make sure Master is selected and click "Next".
+
 ### Compiling with Maven
 
 ### ATTENTION!
