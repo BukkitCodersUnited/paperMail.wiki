@@ -46,6 +46,8 @@ Once you choose import, you will get a menu like this picture, and if you have t
 
 On the next screen, click "Clone URI" and click the "Next" button at the bottom.
 
+![](http://i940.photobucket.com/albums/ad241/Drkmatr1984/cloneuri2_zpsc611053f.png)
+
 ### Compiling with Maven
 
 ### ATTENTION!
