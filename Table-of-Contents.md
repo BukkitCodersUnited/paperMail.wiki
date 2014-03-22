@@ -4,3 +4,4 @@
 4. [Config.yml Configuration](https://github.com/BukkitCodersUnited/paperMail/wiki/Config.yml-Configuration)
 5. [Dependencies and Todo List](https://github.com/BukkitCodersUnited/paperMail/wiki/Dependencies-and-Todo-List)
 6. [How to Compile from Source](https://github.com/BukkitCodersUnited/paperMail/wiki/How-to-Compile-from-Source)
+7. [License and Legal Poop](https://github.com/BukkitCodersUnited/paperMail/wiki/License-and-Legal-Poop)
