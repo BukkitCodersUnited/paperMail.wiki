@@ -27,7 +27,7 @@ general:
 
   MailItemID: 339   // Item ID of the Item which is used to create item mails
 
-  MailItemDV: 1     // Data value of the Item which is used to create item mails
+  MailItemDV: 1     // Durability value of the Item which is used to create item mails
 
   MailItemName: Letter paper  // Name of the Item which is used to create item mails
 
