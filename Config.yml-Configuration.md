@@ -1,7 +1,7 @@
 ### Configuration
 general:
 
-  EnableTextMail: true       //Allow the use of Text mail messages with /papermail sendtext
+  EnableTextMail: true     // Allow the use of Text mail messages with /papermail sendtext
 
   EnableItemMail: true      // Allow the use of Item Mailing
 
