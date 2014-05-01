@@ -21,18 +21,22 @@ general:
 
   DefaultBoxRows: 4   // Size of the default inbox which is accessed by left clicking the sign
 
-  EnderChestRequirementID: 368
+  EnderChestRequirementID: 368  // Item ID of the Item type which is used to open your enderchest from within the ItemMail GUI.
 
-  EnderChestRequirementDV: 0
+  EnderChestRequirementDV: 0  // Durability value of the item which is used to open your enderchest from within the ItemMail GUI.
 
-  MailItemID: 339   // Item ID of the Item which is used to create item mails
+  CurrencyItemID: 266  // Item ID of the Item type which is used as currency when using the default economy
+
+  MailItemID: 339   // Item ID of the Item type which is used to create item mails
 
   MailItemDV: 1     // Durability value of the Item which is used to create item mails
+
+  BankNoteID: 339   // Item ID of the Item type which is used to create Bank Note Items
 
   MailItemName: Letter paper  // Name of the Item which is used to create item mails
 
 messages:
 
-  inbox-full-send: The mailbox of %recipient% is full, the items have been sent back to you.  // Message displayed when recipients mailbox is full
+  inbox-full-send: The mailbox of %recipient% is full, the items have been sent back to you.  // Message displayed when recipients mailbox is full - deprecated
 
   ingredient-missing: You are missing %item% to create a new letter.   // Message displayed when missing ingredients to create Letter Paper Item.
